@@ -1,5 +1,3 @@
-
-
 # 書名: 用 Python 學習 λ-Calculus
 
 * [第 1 章：λ-Calculus](./01-LambdaCalculus)
